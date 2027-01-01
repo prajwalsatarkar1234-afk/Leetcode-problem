@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/prajwalsatarkar1234-afk/Leetcode-problem/tree/master/0018-4sum) |
 | [0027-remove-element](https://github.com/prajwalsatarkar1234-afk/Leetcode-problem/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/prajwalsatarkar1234-afk/Leetcode-problem/tree/master/0031-next-permutation) |
+| [0033-search-in-rotated-sorted-array](https://github.com/prajwalsatarkar1234-afk/Leetcode-problem/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/prajwalsatarkar1234-afk/Leetcode-problem/tree/master/0035-search-insert-position) |
 | [0066-plus-one](https://github.com/prajwalsatarkar1234-afk/Leetcode-problem/tree/master/0066-plus-one) |
 | [0136-single-number](https://github.com/prajwalsatarkar1234-afk/Leetcode-problem/tree/master/0136-single-number) |
@@ -58,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/prajwalsatarkar1234-afk/Leetcode-problem/tree/master/0004-median-of-two-sorted-arrays) |
+| [0033-search-in-rotated-sorted-array](https://github.com/prajwalsatarkar1234-afk/Leetcode-problem/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/prajwalsatarkar1234-afk/Leetcode-problem/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/prajwalsatarkar1234-afk/Leetcode-problem/tree/master/0069-sqrtx) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/prajwalsatarkar1234-afk/Leetcode-problem/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
